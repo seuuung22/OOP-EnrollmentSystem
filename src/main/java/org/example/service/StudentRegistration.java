@@ -1,46 +1,40 @@
 package org.example.service;
 
-import org.example.model.Student;
-
 import java.util.*;
+import org.example.model.Student;
 
 public class StudentRegistration {
     private ArrayList<Student> studentList = new ArrayList<>();
-    Scanner hh = new Scanner(System.in);
+    Scanner scan = new Scanner(System.in);
 
-    //Create
-    public void addStudent(Student student){
+    public void saveStudent(Student student) {
         studentList.add(student);
     }
 
-    //Read
-    public void displayAll(){
-        System.out.println(studentList);
-    }
-
-    //Update
-    public String updateStudent(Student student){
-        for(int i = 0; i < studentList.size(); i++){
-            if(studentList.get(i).getStudentID() == (student.getStudentID())){
-                System.out.print("Enter student name: ");
-                String studentName = hh.nextLine();
-
-                System.out.print("Enter program: ");
-                String program = hh.nextLine();
-
-                studentList.set(i, new Student(student. getStudentID(), studentName, program));
-                return "Successfully updated";
+    public void displayAllStudent() {
+        if (studentList.isEmpty()) {
+            System.out.println("No students found.");
+        } else {
+            for (Student s : studentList) {
+                System.out.println(s);
             }
         }
-        return "Student not found";
     }
 
-    //Remove
-    public String delete(Student student){
-        for(int i = 0; i < studentList.size(); i++){
-            if(studentList.get(i).getStudentID() == (student.getStudentID())){
+    public void updateStudent(Student student) {
+        for (int i = 0; i < studentList.size(); i++) {
+            if (studentList.get(i).getID() == student.getID()) {
+                studentList.set(i, student);
+                break;
+            }
+        }
+    }
+
+    public String delete(Student student) {
+        for (int i = 0; i < studentList.size(); i++) {
+            if (studentList.get(i).getID() == student.getID()) {
                 studentList.remove(i);
-                return "Successfully deleted.";
+                return "Deleted Successfully";
             }
         }
         return "Error";
