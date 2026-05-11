@@ -1,0 +1,67 @@
+<html>
+<head>
+<title>Course.java</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #cf8e6d;}
+.s1 { color: #bcbec4;}
+.s2 { color: #bcbec4;}
+.s3 { color: #6aab73;}
+</style>
+</head>
+<body bgcolor="#191a1c">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Course.java</font>
+</center></td></tr></table>
+<pre><span class="s0">package </span><span class="s1">org</span><span class="s2">.</span><span class="s1">example</span><span class="s2">.</span><span class="s1">model</span><span class="s2">;</span>
+
+<span class="s0">public class </span><span class="s1">Course </span><span class="s2">{</span>
+    <span class="s0">private </span><span class="s1">String courseID</span><span class="s2">;</span>
+    <span class="s0">private </span><span class="s1">String courseName</span><span class="s2">;</span>
+    <span class="s0">private </span><span class="s1">String program</span><span class="s2">;</span>
+
+    <span class="s0">public </span><span class="s1">Course</span><span class="s2">(){</span>
+
+    <span class="s2">}</span>
+
+    <span class="s0">public </span><span class="s1">Course</span><span class="s2">(</span><span class="s1">String cID</span><span class="s2">, </span><span class="s1">String cName</span><span class="s2">, </span><span class="s1">String program</span><span class="s2">){</span>
+        <span class="s0">this</span><span class="s2">.</span><span class="s1">courseID </span><span class="s2">= </span><span class="s1">cID</span><span class="s2">;</span>
+        <span class="s0">this</span><span class="s2">.</span><span class="s1">courseName </span><span class="s2">= </span><span class="s1">cName</span><span class="s2">;</span>
+        <span class="s0">this</span><span class="s2">.</span><span class="s1">program </span><span class="s2">= </span><span class="s1">program</span><span class="s2">;</span>
+    <span class="s2">}</span>
+
+    <span class="s0">public </span><span class="s1">String getCourseID</span><span class="s2">(){</span>
+        <span class="s0">return </span><span class="s1">courseID</span><span class="s2">;</span>
+    <span class="s2">}</span>
+
+    <span class="s0">public </span><span class="s1">String getCourseName</span><span class="s2">(){</span>
+        <span class="s0">return </span><span class="s1">courseName</span><span class="s2">;</span>
+    <span class="s2">}</span>
+
+    <span class="s0">public </span><span class="s1">String program</span><span class="s2">(){</span>
+        <span class="s0">return </span><span class="s1">program</span><span class="s2">;</span>
+    <span class="s2">}</span>
+
+    <span class="s0">public void </span><span class="s1">setCourseName</span><span class="s2">(</span><span class="s1">String cName</span><span class="s2">){</span>
+        <span class="s0">this</span><span class="s2">.</span><span class="s1">courseName </span><span class="s2">= </span><span class="s1">cName</span><span class="s2">;</span>
+    <span class="s2">}</span>
+
+    <span class="s0">public void </span><span class="s1">setCourseID</span><span class="s2">(</span><span class="s1">String cID</span><span class="s2">){</span>
+        <span class="s0">this</span><span class="s2">.</span><span class="s1">courseID </span><span class="s2">= </span><span class="s1">cID</span><span class="s2">;</span>
+    <span class="s2">}</span>
+
+    <span class="s0">public void </span><span class="s1">setProgram</span><span class="s2">(</span><span class="s1">String program</span><span class="s2">){</span>
+        <span class="s0">this</span><span class="s2">.</span><span class="s1">program </span><span class="s2">= </span><span class="s1">program</span><span class="s2">;</span>
+    <span class="s2">}</span>
+
+    <span class="s0">public void </span><span class="s1">display</span><span class="s2">() {</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;Course ID: &quot; </span><span class="s2">+ </span><span class="s1">getCourseID</span><span class="s2">());</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;Course Name: &quot; </span><span class="s2">+ </span><span class="s1">getCourseName</span><span class="s2">());</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;Program: &quot; </span><span class="s2">+ </span><span class="s1">program</span><span class="s2">());</span>
+    <span class="s2">}</span>
+<span class="s2">}</span>
+</pre>
+</body>
+</html>

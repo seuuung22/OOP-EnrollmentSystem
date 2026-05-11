@@ -1,0 +1,107 @@
+<html>
+<head>
+<title>Student.java</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #cf8e6d;}
+.s1 { color: #bcbec4;}
+.s2 { color: #bcbec4;}
+.s3 { color: #2aacb8;}
+.s4 { color: #6aab73;}
+.s5 { color: #7a7e85;}
+</style>
+</head>
+<body bgcolor="#191a1c">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Student.java</font>
+</center></td></tr></table>
+<pre><span class="s0">package </span><span class="s1">org</span><span class="s2">.</span><span class="s1">example</span><span class="s2">.</span><span class="s1">model</span><span class="s2">;</span>
+
+<span class="s0">public class </span><span class="s1">Student </span><span class="s2">{</span>
+    <span class="s0">private int </span><span class="s1">StudentID</span><span class="s2">;</span>
+    <span class="s0">private </span><span class="s1">String studentName</span><span class="s2">;</span>
+    <span class="s0">private </span><span class="s1">String program</span><span class="s2">;</span>
+
+
+    <span class="s0">public </span><span class="s1">Student</span><span class="s2">(){</span>
+        <span class="s0">this</span><span class="s2">(</span><span class="s3">0</span><span class="s2">);</span>
+    <span class="s2">}</span>
+
+    <span class="s0">public </span><span class="s1">Student</span><span class="s2">(</span><span class="s0">int </span><span class="s1">StudentID</span><span class="s2">){</span>
+        <span class="s0">this</span><span class="s2">(</span><span class="s1">StudentID</span><span class="s2">, </span><span class="s4">&quot;Unknown&quot;</span><span class="s2">);</span>
+    <span class="s2">}</span>
+
+    <span class="s0">public </span><span class="s1">Student</span><span class="s2">(</span><span class="s0">int </span><span class="s1">StudentID</span><span class="s2">, </span><span class="s1">String studentName</span><span class="s2">) {</span>
+        <span class="s0">this</span><span class="s2">(</span><span class="s1">StudentID</span><span class="s2">, </span><span class="s1">studentName</span><span class="s2">, </span><span class="s4">&quot;Information Technology&quot;</span><span class="s2">);</span>
+    <span class="s2">}</span>
+
+    <span class="s0">public </span><span class="s1">Student</span><span class="s2">(</span><span class="s0">int </span><span class="s1">ID</span><span class="s2">, </span><span class="s1">String name</span><span class="s2">, </span><span class="s1">String program</span><span class="s2">){</span>
+        <span class="s0">this</span><span class="s2">.</span><span class="s1">StudentID </span><span class="s2">= </span><span class="s1">ID</span><span class="s2">;</span>
+        <span class="s0">this</span><span class="s2">.</span><span class="s1">studentName </span><span class="s2">= </span><span class="s1">name</span><span class="s2">;</span>
+        <span class="s0">this</span><span class="s2">.</span><span class="s1">program </span><span class="s2">= </span><span class="s1">program</span><span class="s2">;</span>
+    <span class="s2">}</span>
+
+    <span class="s0">public int </span><span class="s1">getStudentID</span><span class="s2">(){</span>
+        <span class="s0">return </span><span class="s1">StudentID</span><span class="s2">;</span>
+    <span class="s2">}</span>
+
+    <span class="s0">public </span><span class="s1">String getStudentName</span><span class="s2">(){</span>
+        <span class="s0">return </span><span class="s1">studentName</span><span class="s2">;</span>
+    <span class="s2">}</span>
+
+    <span class="s0">public </span><span class="s1">String getProgram</span><span class="s2">(){</span>
+        <span class="s0">return </span><span class="s1">program</span><span class="s2">;</span>
+    <span class="s2">}</span>
+
+
+    <span class="s0">public void </span><span class="s1">setName</span><span class="s2">(</span><span class="s1">String name</span><span class="s2">){</span>
+        <span class="s0">this</span><span class="s2">.</span><span class="s1">studentName </span><span class="s2">= </span><span class="s1">name</span><span class="s2">;</span>
+    <span class="s2">}</span>
+
+<span class="s5">//    public void setStudentID(int ID){</span>
+<span class="s5">//        this.StudentID = ID;</span>
+<span class="s5">//    }</span>
+
+    <span class="s0">public void </span><span class="s1">setProgram</span><span class="s2">(</span><span class="s1">String program</span><span class="s2">){</span>
+        <span class="s0">this</span><span class="s2">.</span><span class="s1">program </span><span class="s2">= </span><span class="s1">program</span><span class="s2">;</span>
+    <span class="s2">}</span>
+
+
+    <span class="s0">public void </span><span class="s1">display</span><span class="s2">(){</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s4">&quot;Student ID: &quot; </span><span class="s2">+ </span><span class="s1">getStudentID</span><span class="s2">());</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s4">&quot;Student Name: &quot; </span><span class="s2">+ </span><span class="s1">getStudentName</span><span class="s2">());</span>
+        <span class="s1">System</span><span class="s2">.</span><span class="s1">out</span><span class="s2">.</span><span class="s1">println</span><span class="s2">(</span><span class="s4">&quot;Program: &quot; </span><span class="s2">+ </span><span class="s1">getProgram</span><span class="s2">());</span>
+    <span class="s2">}</span>
+
+
+    <span class="s1">@Override</span>
+    <span class="s0">public </span><span class="s1">String toString</span><span class="s2">() {</span>
+        <span class="s0">return </span><span class="s4">&quot;Student{&quot; </span><span class="s2">+</span>
+                <span class="s4">&quot;StudentID=&quot; </span><span class="s2">+ </span><span class="s1">StudentID </span><span class="s2">+</span>
+                <span class="s4">&quot;, studentName='&quot; </span><span class="s2">+ </span><span class="s1">studentName </span><span class="s2">+ </span><span class="s4">'</span><span class="s0">\'</span><span class="s4">' </span><span class="s2">+</span>
+                <span class="s4">&quot;, program='&quot; </span><span class="s2">+ </span><span class="s1">program </span><span class="s2">+ </span><span class="s4">'</span><span class="s0">\'</span><span class="s4">' </span><span class="s2">+</span>
+                <span class="s4">'}'</span><span class="s2">;</span>
+    <span class="s2">}</span>
+<span class="s2">}</span>
+<span class="s5">/* 
+------------------------Notes---------------------------- 
+   public Person(String name, int age){ 
+        this.name = name; 
+        this.age = age; 
+    } 
+ 
+    //Getter 
+    public String getName(){ 
+        return name; 
+    } 
+ 
+    //Setter 
+    public void setName(String name){ 
+        this.name = name; 
+ 
+------------------------Notes---------------------------- 
+ */</span></pre>
+</body>
+</html>

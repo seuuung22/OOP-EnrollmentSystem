@@ -1,30 +1,54 @@
 package org.example;
+import java.util.*;
 
-public class Main{
-    public static void main(String[] args){
-        Student student = new Student();
-        student.setStudentID("000123");
-        student.setStudentName("John Doe");
-        student.setProgram("Information Technology");
 
-        student.display();
+import org.example.model.Course;
+import org.example.model.Student;
+import org.example.service.CourseRegistration;
+import org.example.service.StudentRegistration;
 
-        System.out.println("Student ID:" + student.getStudentID());
-        System.out.println("Student Name:" + student.getStudentName());
-        System.out.println("Program" + student.getProgram());
+public class Main {
+    public static void main(String[] args) {
+        
 
-        Student student2 = new Student();
-        student2.setStudentID("000124");
-        student2.setStudentName("Jane Doe");
-        student2.setProgram("Information Technology");
+        //**STUDENT REGISTRATION**
 
-        System.out.println("Student ID:" + student.getStudentID());
-        System.out.println("StudentName:" + student.getStudentName());
-        System.out.println("Program:" + student.getProgram());
+        StudentRegistration studentRegistration = new StudentRegistration();
 
-        Course course = new Course( );
-        System.out.println("Course ID: " + course.getCourseID());
-        System.out.println("Course name: " + course.getCourseName());
-        System.out.println("Program: " + course.getProgram());
+        //SAVE STUDENT
+        studentRegistration.addStudent(new Student(1, "John", "Infoman"));
+        studentRegistration.addStudent(new Student(2, "Joenel Mendoze", "BSIT"));
+        studentRegistration.addStudent(new Student(3, "John Ferrari", "BSIT"));
+
+        //READ
+        studentRegistration.displayAll();
+
+        //UPDATE
+        studentRegistration.updateStudent(new Student(1,"John Jay", "BSIT"));
+
+
+        //DElETE
+        studentRegistration.delete(new Student(1, "John Jay", "BSIT"));
+
+
+        //**COURSE REGISTRATION**
+        CourseRegistration courseRegistration = new CourseRegistration();
+
+        //CREATE
+        courseRegistration.saveCourse(new Course(1,"Inteprog", "BSIT"));
+
+        //READ
+        courseRegistration.displayAllCourse();
+
+        //UPDATE
+        courseRegistration.updateCourse(new Course(1, "Infoman", "BSIT"));
+
+        //DELETE
+        courseRegistration.deleteCourse(new Course(1, "Infoman", "BSIT"));
+
+
+
+
+
     }
 }
